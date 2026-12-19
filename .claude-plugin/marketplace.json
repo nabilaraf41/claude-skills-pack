@@ -1,7 +1,14 @@
 {
   "name": "claude-skills-pack",
-  "owner": {"name": "Nabil Araf"},
+  "description": "Skills for keeping a repo healthy",
+  "owner": {
+    "name": "Nabil Araf"
+  },
   "plugins": [
-    {"name": "repo-care-skills", "source": "./", "description": "Skills for keeping a repo healthy: .gitignore, .env.example, CI failures, leaked keys and good first issues"}
+    {
+      "name": "repo-care-skills",
+      "source": "./",
+      "description": "Skills for keeping a repo healthy: .gitignore, .env.example, CI failures, leaked keys and good first issues"
+    }
   ]
 }
