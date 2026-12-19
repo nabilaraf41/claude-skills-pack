@@ -1,0 +1,9 @@
+{
+  "name": "repo-care-skills",
+  "description": "Skills for keeping a repo healthy: .gitignore, .env.example, CI failures, leaked keys and good first issues",
+  "version": "0.1.0",
+  "author": {"name": "Nabil Araf"},
+  "homepage": "https://github.com/nabilaraf41/claude-skills-pack",
+  "license": "MIT",
+  "skills": "./skills/"
+}
