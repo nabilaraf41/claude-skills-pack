@@ -1,6 +1,6 @@
 # claude-skills-pack
 
-Five skills for Claude that take care of the boring parts of keeping a repo healthy. Each one is a single `SKILL.md` you can read in two minutes.
+Fifteen skills for Claude that take care of the boring parts of keeping a repo healthy. Each one is a single `SKILL.md` you can read in two minutes.
 
 | Skill | What it does |
 |---|---|
@@ -9,6 +9,16 @@ Five skills for Claude that take care of the boring parts of keeping a repo heal
 | [ci-failure-explainer](skills/ci-failure-explainer/SKILL.md) | Finds the first real error in a failed CI log, explains it and proposes the smallest fix |
 | [leaked-key-responder](skills/leaked-key-responder/SKILL.md) | What to do, in order, when a key was pushed: revoke first, replace, check for misuse, then clean up |
 | [good-first-issue-writer](skills/good-first-issue-writer/SKILL.md) | Turns a small task into an issue a newcomer can finish alone |
+| [ci-workflow-writer](skills/ci-workflow-writer/SKILL.md) | Writes a GitHub Actions workflow that runs your project's own install, lint and test commands |
+| [dependency-update-reviewer](skills/dependency-update-reviewer/SKILL.md) | Reads the release notes of a Dependabot update, checks which breaking changes your code uses, and says merge, fix first or wait |
+| [pre-commit-setup](skills/pre-commit-setup/SKILL.md) | Sets up pre-commit hooks that run the tools you already use |
+| [contributing-guide-writer](skills/contributing-guide-writer/SKILL.md) | Writes a short CONTRIBUTING.md from your real setup and test commands |
+| [issue-template-writer](skills/issue-template-writer/SKILL.md) | Writes bug report and feature request forms that ask for what you need |
+| [release-checklist](skills/release-checklist/SKILL.md) | Bumps the version everywhere, writes notes, tags and publishes, and asks before anything final |
+| [branch-cleanup](skills/branch-cleanup/SKILL.md) | Finds merged and abandoned branches and deletes only the ones you pick |
+| [large-file-finder](skills/large-file-finder/SKILL.md) | Finds the files that make your repo huge, even deleted ones, and explains the fixes |
+| [repo-about-writer](skills/repo-about-writer/SKILL.md) | Writes the About description and topics so people find your repo |
+| [security-policy-writer](skills/security-policy-writer/SKILL.md) | Writes a SECURITY.md and turns on private vulnerability reporting |
 
 ## Install
 

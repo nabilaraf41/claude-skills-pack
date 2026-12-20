@@ -8,7 +8,7 @@
     {
       "name": "repo-care-skills",
       "source": "./",
-      "description": "Skills for keeping a repo healthy: .gitignore, .env.example, CI failures, leaked keys and good first issues"
+      "description": "Skills for keeping a repo healthy: .gitignore, CI, releases, dependencies, branches, leaked keys and more"
     }
   ]
 }
